@@ -7,7 +7,8 @@
 #   1. The actual top-level agent directories on disk
 #   2. AGENT_DIRS in scripts/convert.sh
 #   3. AGENT_DIRS in scripts/lint-agents.sh
-#   4. The path filters in .github/workflows/lint-agents.yml
+#   4. The path filters in .github/workflows/lint-agents.yml (when present —
+#      this fork runs checks locally via scripts/check-all.sh, not CI)
 #   5. Every divisions.json entry has label, icon, and color
 #
 # Add a division: create its directory, add an entry to divisions.json, then
@@ -91,7 +92,9 @@ compare "scripts/lint-agents.sh AGENT_DIRS" "$(agent_dirs_array scripts/lint-age
 # Workflow path filters: every canonical division must appear as `<div>/` in
 # the lint workflow, or new divisions silently skip CI.
 WF=".github/workflows/lint-agents.yml"
+ci_checked=0
 if [[ -f "$WF" ]]; then
+  ci_checked=1
   while IFS= read -r div; do
     grep -qE "\b${div}/" "$WF" || fail "$WF has no path filter for division '$div'"
   done < <(canonical)
@@ -115,7 +118,8 @@ if [[ -f "$WF" ]]; then
     fi
   fi
 else
-  fail "$WF not found"
+  # No CI workflows in this fork; all checks run locally via check-all.sh.
+  echo "SKIP $WF not found — no CI workflow to validate"
 fi
 
 # Every entry must have label, icon, and color.
@@ -155,4 +159,6 @@ if [[ $errors -gt 0 ]]; then
   echo "FAILED: $errors divisions consistency error(s). $JSON is the source of truth."
   exit 1
 fi
-echo "PASSED: $count divisions consistent across $JSON, directories, scripts, and CI."
+ci_note=""
+if [[ $ci_checked -eq 1 ]]; then ci_note=", and CI"; fi
+echo "PASSED: $count divisions consistent across $JSON, directories, scripts$ci_note."
