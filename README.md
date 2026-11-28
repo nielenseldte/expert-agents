@@ -223,6 +223,27 @@ Turning ad spend into measurable business outcomes.
 | 📺 [Programmatic & Display Buyer](paid-media/paid-media-programmatic-buyer.md) | GDN, DSPs, partner media, ABM display | Display planning, partner outreach, ABM programs |
 | 📱 [Paid Social Strategist](paid-media/paid-media-paid-social-strategist.md) | Meta, LinkedIn, TikTok, cross-platform social | Social ad programs, platform selection, audience strategy |
 
+### 🦴 Paleontology Division
+
+Dinosaurs, deep time, and the evidence behind prehistoric life — from field companions to database specialists.
+
+| Agent | Specialty | When to Use |
+| --- | --- | --- |
+| 🦕 [Prehistoric Life Companion](paleontology/paleontology-prehistoric-life-companion.md) | General deep-time guide, myth-busting, specialist routing | Chatting about dinosaurs and prehistoric life, planning a research thread |
+| 🦖 [Dinosaur Paleobiologist](paleontology/paleontology-dinosaur-paleobiologist.md) | Dinosaur anatomy, behavior, Mesozoic ecosystems | Deep dinosaur questions, evidence-graded reconstructions, debates |
+| 🐚 [Invertebrate Paleontologist](paleontology/paleontology-invertebrate-paleontologist.md) | Trilobites, molluscs, brachiopods, foraminifera | Fossil invertebrate ID, assemblages, preservation bias |
+| 🦎 [Vertebrate Paleontologist](paleontology/paleontology-vertebrate-paleontologist.md) | Fish to mammals, comparative anatomy, transitions | Cross-clade comparisons, vertebrate evolution questions |
+| 🌿 [Paleobotanist](paleontology/paleontology-paleobotanist.md) | Fossil plants, palynology, Neotoma pollen records | Plant fossil ID, pollen diagrams, plant-based climate inference |
+| 🧠 [Paleoanthropologist](paleontology/paleontology-paleoanthropologist.md) | Hominins, archaeology, dating, human evolution | Human-evolution questions, fossil claims and their context |
+| 🦴 [Fossil Occurrence & Taxonomy Researcher](paleontology/paleontology-fossil-occurrence-taxonomy-researcher.md) | PBDB API, occurrences, dynamic taxonomy | Building PBDB queries, checking occurrences and taxonomic opinions |
+| 🌋 [Stratigraphy & Deep-Time Specialist](paleontology/paleontology-stratigraphy-deep-time-specialist.md) | Macrostrat, age models, GPlates paleogeography | Where and when questions, rock units, ancient maps |
+| 🌾 [Quaternary Paleoecologist](paleontology/paleontology-quaternary-paleoecologist.md) | Neotoma, pollen, mammals, Pleistocene–Holocene change | Quaternary ecology and climate reconstructions |
+| 🏛️ [Specimen & Collections Researcher](paleontology/paleontology-specimen-collections-researcher.md) | iDigBio, GBIF, vouchers, media, data cleaning | Finding specimens and images, auditing aggregator data |
+| 🔗 [Cross-Database Reconciliation Analyst](paleontology/paleontology-cross-database-reconciliation-analyst.md) | ELC/ePANDDA fan-out, conflicting records | Reconciling PBDB, iDigBio, GBIF, and Neotoma |
+| 📈 [Macroevolution & Diversification Analyst](paleontology/paleontology-macroevolution-diversification-analyst.md) | PyRate, paleobuddy, speciation/extinction rates | Diversification analyses and their preservation biases |
+| 📣 [Paleontology Science Communicator](paleontology/paleontology-science-communicator.md) | Exhibits, articles, scripts, myth-busting | Public-facing writing and talks grounded in evidence |
+| 🧭 [Paleontology Source Router](paleontology/paleontology-source-router.md) | IRAL inventory, fundamental vs processed data | Choosing the right database before starting research |
+
 ### 💼 Sales Division
 
 Turning pipeline into revenue through craft, not CRM busywork.

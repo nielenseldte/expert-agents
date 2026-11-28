@@ -25,6 +25,7 @@ AGENT_DIRS=(
   healthcare
   marketing
   paid-media
+  paleontology
   product
   project-management
   research
